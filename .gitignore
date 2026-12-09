@@ -1,0 +1,47 @@
+# ---- 环境与密钥 ----
+.env
+.env.product
+.env.*.local
+keys/
+*.pem
+*.key
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.cover
+.venv/
+venv/
+env/
+
+# ---- 运行时数据与本地依赖包 ----
+storage/
+offline_packages/
+smt_deps_py310.zip
+*.whl
+*.7z
+*.zip
+app/log/
+app/logs/
+logs/
+*.log
+
+# ---- 编辑器与工具 ----
+.idea/
+.vscode/
+.trae/
+.qoder/
+*.swp
+
+# ---- 系统 ----
+.DS_Store
+Thumbs.db
+desktop.ini
